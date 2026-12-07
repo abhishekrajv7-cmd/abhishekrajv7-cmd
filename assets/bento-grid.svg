@@ -1,0 +1,33 @@
+<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Card 1: Web & App Dev -->
+  <rect x="2" y="4" width="438" height="98" rx="14" fill="#0d1322" stroke="#3b82f6" stroke-opacity="0.4" stroke-width="1.2"/>
+  <rect x="18" y="20" width="38" height="38" rx="10" fill="#1e3a8a" fill-opacity="0.45" stroke="#3b82f6" stroke-opacity="0.5"/>
+  <text x="37" y="44" text-anchor="middle" fill="#60a5fa" font-family="ui-sans-serif, system-ui, sans-serif" font-size="18">🌐</text>
+  <text x="68" y="36" fill="#f1f5f9" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="700">Web &amp; App Development</text>
+  <text x="68" y="56" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Building responsive websites, functional apps,</text>
+  <text x="68" y="74" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">and clean backends with HTML, CSS, Python &amp; SQL.</text>
+
+  <!-- Card 2: Automation -->
+  <rect x="460" y="4" width="438" height="98" rx="14" fill="#0d1322" stroke="#8b5cf6" stroke-opacity="0.4" stroke-width="1.2"/>
+  <rect x="476" y="20" width="38" height="38" rx="10" fill="#4c1d95" fill-opacity="0.45" stroke="#8b5cf6" stroke-opacity="0.5"/>
+  <text x="495" y="44" text-anchor="middle" fill="#a78bfa" font-family="ui-sans-serif, system-ui, sans-serif" font-size="18">⚙️</text>
+  <text x="526" y="36" fill="#f1f5f9" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="700">Workflow Automation</text>
+  <text x="526" y="56" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Designing smart Python scripts, bots, and</text>
+  <text x="526" y="74" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">automated pipelines that save hours of manual work.</text>
+
+  <!-- Card 3: Reverse Engineering -->
+  <rect x="2" y="116" width="438" height="98" rx="14" fill="#0d1322" stroke="#f43f5e" stroke-opacity="0.4" stroke-width="1.2"/>
+  <rect x="18" y="132" width="38" height="38" rx="10" fill="#881337" fill-opacity="0.45" stroke="#f43f5e" stroke-opacity="0.5"/>
+  <text x="37" y="156" text-anchor="middle" fill="#fb7185" font-family="ui-sans-serif, system-ui, sans-serif" font-size="18">🔍</text>
+  <text x="68" y="148" fill="#f1f5f9" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="700">Reverse Engineering</text>
+  <text x="68" y="168" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Deconstructing software, APIs, and binaries to</text>
+  <text x="68" y="186" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">understand how systems operate under the hood.</text>
+
+  <!-- Card 4: Vibecoding & AI -->
+  <rect x="460" y="116" width="438" height="98" rx="14" fill="#0d1322" stroke="#f59e0b" stroke-opacity="0.4" stroke-width="1.2"/>
+  <rect x="476" y="132" width="38" height="38" rx="10" fill="#78350f" fill-opacity="0.45" stroke="#f59e0b" stroke-opacity="0.5"/>
+  <text x="495" y="156" text-anchor="middle" fill="#fbbf24" font-family="ui-sans-serif, system-ui, sans-serif" font-size="18">✨</text>
+  <text x="526" y="148" fill="#f1f5f9" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="700">Vibecoding &amp; Tech Exploration</text>
+  <text x="526" y="168" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Pairing AI-assisted development with curiosity</text>
+  <text x="526" y="186" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">to rapidly prototype, experiment, and ship ideas.</text>
+</svg>

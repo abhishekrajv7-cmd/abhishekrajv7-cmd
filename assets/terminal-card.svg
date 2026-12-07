@@ -1,0 +1,36 @@
+<svg width="900" height="235" viewBox="0 0 900 235" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="termBg" x1="0" y1="0" x2="900" y2="235" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b101b"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Terminal Window -->
+  <rect x="2" y="2" width="896" height="231" rx="14" fill="url(#termBg)" stroke="#1e293b" stroke-width="1.5"/>
+  <!-- Top Bar -->
+  <path d="M 2 16 Q 2 2 16 2 L 884 2 Q 898 2 898 16 L 898 38 L 2 38 Z" fill="#161f30"/>
+  <line x1="2" y1="38" x2="898" y2="38" stroke="#1e293b" stroke-width="1"/>
+  <!-- Traffic Lights -->
+  <circle cx="24" cy="20" r="6" fill="#ef4444"/>
+  <circle cx="44" cy="20" r="6" fill="#f59e0b"/>
+  <circle cx="64" cy="20" r="6" fill="#22c55e"/>
+  <text x="450" y="24" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">abhishek@dev: ~/profile.json</text>
+
+  <!-- JSON Content -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5">
+    <text x="28" y="68" fill="#64748b">{</text>
+
+    <text x="48" y="94" fill="#60a5fa">"name"<tspan fill="#94a3b8">:</tspan> <tspan fill="#a7f3d0">"Abhishek Raj Verma"</tspan><tspan fill="#64748b">,</tspan></text>
+
+    <text x="48" y="120" fill="#60a5fa">"university"<tspan fill="#94a3b8">:</tspan> <tspan fill="#a7f3d0">"Newton School of Technology — B.Tech CSE (AI &amp; ML)"</tspan><tspan fill="#64748b">,</tspan></text>
+
+    <text x="48" y="146" fill="#60a5fa">"schooling"<tspan fill="#94a3b8">:</tspan> <tspan fill="#a7f3d0">"Doon International School, Dehradun"</tspan><tspan fill="#64748b">,</tspan></text>
+
+    <text x="48" y="172" fill="#60a5fa">"stack"<tspan fill="#94a3b8">:</tspan> <tspan fill="#fde68a">["Python", "HTML", "CSS", "SQL", "Automation", "App &amp; Web Dev"]</tspan><tspan fill="#64748b">,</tspan></text>
+
+    <text x="48" y="198" fill="#60a5fa">"interests"<tspan fill="#94a3b8">:</tspan> <tspan fill="#c4b5fd">["Reverse Engineering", "Vibecoding", "Exploring New Tech"]</tspan></text>
+
+    <text x="28" y="220" fill="#64748b">}</text>
+  </g>
+</svg>

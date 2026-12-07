@@ -1,0 +1,80 @@
+<svg width="900" height="250" viewBox="0 0 900 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#13112c"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(170 60) rotate(35) scale(320 200)">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(740 190) rotate(-25) scale(340 210)">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="900" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="500" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="60%" stop-color="#bfdbfe"/>
+      <stop offset="100%" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.8" stroke-opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <!-- Main Card -->
+  <rect x="2" y="2" width="896" height="246" rx="18" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.5"/>
+  <rect x="2" y="2" width="896" height="246" rx="18" fill="url(#grid)"/>
+  <rect x="2" y="2" width="896" height="246" rx="18" fill="url(#glowLeft)"/>
+  <rect x="2" y="2" width="896" height="246" rx="18" fill="url(#glowRight)"/>
+
+  <!-- Decorative Orbit / Nodes on Right -->
+  <g opacity="0.75">
+    <circle cx="775" cy="125" r="68" stroke="#3b82f6" stroke-width="1" stroke-dasharray="5 5" stroke-opacity="0.45">
+      <animateTransform attributeName="transform" type="rotate" from="0 775 125" to="360 775 125" dur="28s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="775" cy="125" r="44" stroke="#8b5cf6" stroke-width="1.2" stroke-dasharray="8 4" stroke-opacity="0.55">
+      <animateTransform attributeName="transform" type="rotate" from="360 775 125" to="0 775 125" dur="18s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="775" cy="125" r="18" fill="#1e293b" stroke="#60a5fa" stroke-width="1.5"/>
+    <text x="775" y="130" text-anchor="middle" fill="#93c5fd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">&lt;/&gt;</text>
+    <circle cx="775" cy="57" r="4" fill="#38bdf8"/>
+    <circle cx="819" cy="125" r="3.5" fill="#a78bfa"/>
+  </g>
+
+  <!-- Status Pill -->
+  <rect x="44" y="40" width="235" height="28" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <circle cx="62" cy="54" r="4.5" fill="#22c55e">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="75" y="58" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600" letter-spacing="0.4">EXPLORING • BUILDING • SHIPPING</text>
+
+  <!-- Name -->
+  <text x="44" y="114" fill="url(#titleGrad)" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.8">Abhishek Raj Verma</text>
+
+  <!-- Subtitle -->
+  <text x="44" y="148" fill="#94a3b8" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="17" font-weight="500">
+    B.Tech CSE (AI &amp; ML) Student @ <tspan fill="#60a5fa" font-weight="600">Newton School of Technology</tspan>
+  </text>
+
+  <!-- Highlight Chips -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">
+    <rect x="44" y="176" width="112" height="30" rx="8" fill="#1e293b" stroke="#3b82f6" stroke-opacity="0.45"/>
+    <text x="100" y="195" text-anchor="middle" fill="#93c5fd">App &amp; Web Dev</text>
+
+    <rect x="166" y="176" width="104" height="30" rx="8" fill="#1e293b" stroke="#8b5cf6" stroke-opacity="0.45"/>
+    <text x="218" y="195" text-anchor="middle" fill="#c4b5fd">Automation</text>
+
+    <rect x="280" y="176" width="154" height="30" rx="8" fill="#1e293b" stroke="#f43f5e" stroke-opacity="0.45"/>
+    <text x="357" y="195" text-anchor="middle" fill="#fda4af">Reverse Engineering</text>
+
+    <rect x="444" y="176" width="104" height="30" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-opacity="0.45"/>
+    <text x="496" y="195" text-anchor="middle" fill="#fcd34d">Vibecoding</text>
+  </g>
+</svg>
