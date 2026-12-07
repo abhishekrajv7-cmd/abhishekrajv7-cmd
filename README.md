@@ -5,6 +5,13 @@
 
 <br/><br/>
 
+<!-- Animated Typing Tagline -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=7DD3FC&center=true&vCenter=true&width=720&lines=B.Tech+CSE+(AI+%26+ML)+%40+Newton+School+of+Technology;Alumni+%40+Doon+International+School%2C+Dehradun;Python+%E2%80%A2+HTML+%E2%80%A2+CSS+%E2%80%A2+SQL+%E2%80%A2+Automation+%E2%80%A2+Vibecoding;Building+Apps+%26+Websites+%E2%80%A2+Exploring+Reverse+Engineering" alt="Typing SVG" />
+</a>
+
+<br/><br/>
+
 <!-- Contact & Visitor Badges -->
 <p>
   <a href="mailto:abhishekraj.v7@gmail.com">
@@ -24,7 +31,7 @@
 
 I am **Abhishek Raj Verma**, an undergraduate pursuing a **B.Tech in Computer Science & Engineering (AI & ML)** at **Newton School of Technology**, after completing my schooling at **Doon International School, Dehradun**.
 
-I am a curious builder and technologist who enjoys turning ideas into real software—across **web and app development**, **workflow automation**, **vibecoding**, and **reverse engineering** to understand how systems work under the hood.
+I am a curious builder and technologist who loves turning ideas into real software—across **web and app development**, **workflow automation**, **vibecoding**, and **reverse engineering** to understand how systems work under the hood.
 
 <div align="center">
   <img src="./assets/journey.svg" width="100%" alt="Education & Exploration Timeline" />
@@ -62,7 +69,13 @@ I am a curious builder and technologist who enjoys turning ideas into real softw
 
 ---
 
-### 🔥 Activity & Consistency
+### 📊 GitHub Impact & Activity
+
+<div align="center">
+  <img src="./assets/impact-card.svg" width="100%" alt="GitHub Impact HUD" />
+</div>
+
+<br/>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=abhishekrajv7-cmd&theme=tokyonight&background=0b1120&border=1e293b&ring=38bdf8&fire=a78bfa&currStreakLabel=38bdf8" alt="GitHub Streak" />
@@ -74,6 +87,6 @@ I am a curious builder and technologist who enjoys turning ideas into real softw
 
 <sub><i>"Always learning, always building, always exploring."</i></sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:070b14,45:0f172a,75:3b82f6,100:8b5cf6&height=110&section=footer" width="100%" alt="Footer Wave" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050811,45:0f172a,75:3b82f6,100:8b5cf6&height=110&section=footer" width="100%" alt="Footer Wave" />
 
 </div>
