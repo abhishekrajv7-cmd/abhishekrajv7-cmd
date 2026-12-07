@@ -1,0 +1,34 @@
+<svg width="900" height="145" viewBox="0 0 900 145" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lineGrad" x1="150" y1="72" x2="750" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="896" height="141" rx="16" fill="#0b1120" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Connecting Line -->
+  <line x1="155" y1="54" x2="745" y2="54" stroke="url(#lineGrad)" stroke-width="2.5" stroke-dasharray="6 4"/>
+
+  <!-- Node 1: Schooling -->
+  <circle cx="155" cy="54" r="14" fill="#1e1b4b" stroke="#a78bfa" stroke-width="2.5"/>
+  <circle cx="155" cy="54" r="5" fill="#c4b5fd"/>
+  <text x="155" y="92" text-anchor="middle" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13.5" font-weight="700">Doon International School</text>
+  <text x="155" y="112" text-anchor="middle" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Dehradun • Schooling</text>
+
+  <!-- Node 2: University -->
+  <circle cx="450" cy="54" r="15" fill="#0c4a6e" stroke="#38bdf8" stroke-width="2.5"/>
+  <circle cx="450" cy="54" r="5.5" fill="#7dd3fc">
+    <animate attributeName="r" values="4.5;6.5;4.5" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="450" y="92" text-anchor="middle" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13.5" font-weight="700">Newton School of Technology</text>
+  <text x="450" y="112" text-anchor="middle" fill="#60a5fa" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="600">B.Tech CSE (AI &amp; ML) • Present</text>
+
+  <!-- Node 3: Explorer -->
+  <circle cx="745" cy="54" r="14" fill="#064e3b" stroke="#22c55e" stroke-width="2.5"/>
+  <circle cx="745" cy="54" r="5" fill="#4ade80"/>
+  <text x="745" y="92" text-anchor="middle" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13.5" font-weight="700">Builder &amp; Tech Explorer</text>
+  <text x="745" y="112" text-anchor="middle" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Apps • Web • Automation • RevEng</text>
+</svg>

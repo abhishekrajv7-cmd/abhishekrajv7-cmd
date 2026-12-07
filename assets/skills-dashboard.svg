@@ -1,0 +1,67 @@
+<svg width="900" height="215" viewBox="0 0 900 215" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="barBlue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="barViolet" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="barGreen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#4ade80"/>
+    </linearGradient>
+    <linearGradient id="barRose" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f43f5e"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="896" height="211" rx="16" fill="#0b1120" stroke="#1e293b" stroke-width="1.5"/>
+
+  <text x="28" y="34" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="0.4">CORE TECHNOLOGIES &amp; DOMAINS</text>
+  <line x1="28" y1="48" x2="872" y2="48" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Left Column -->
+  <g font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">
+    <!-- Python -->
+    <text x="28" y="76" fill="#e2e8f0">Python</text>
+    <text x="415" y="76" text-anchor="end" fill="#7dd3fc" font-size="12">Automation • Scripting • AI/ML</text>
+    <rect x="28" y="84" width="387" height="8" rx="4" fill="#1e293b"/>
+    <rect x="28" y="84" width="355" height="8" rx="4" fill="url(#barBlue)"/>
+
+    <!-- HTML & CSS -->
+    <text x="28" y="122" fill="#e2e8f0">HTML5 &amp; CSS3</text>
+    <text x="415" y="122" text-anchor="end" fill="#c4b5fd" font-size="12">Responsive Web Interfaces</text>
+    <rect x="28" y="130" width="387" height="8" rx="4" fill="#1e293b"/>
+    <rect x="28" y="130" width="340" height="8" rx="4" fill="url(#barViolet)"/>
+
+    <!-- SQL -->
+    <text x="28" y="168" fill="#e2e8f0">SQL</text>
+    <text x="415" y="168" text-anchor="end" fill="#86efac" font-size="12">Relational Data &amp; Queries</text>
+    <rect x="28" y="176" width="387" height="8" rx="4" fill="#1e293b"/>
+    <rect x="28" y="176" width="320" height="8" rx="4" fill="url(#barGreen)"/>
+  </g>
+
+  <!-- Right Column -->
+  <g font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">
+    <!-- Web & App Dev -->
+    <text x="475" y="76" fill="#e2e8f0">App &amp; Website Development</text>
+    <text x="872" y="76" text-anchor="end" fill="#7dd3fc" font-size="12">Full-Stack Building</text>
+    <rect x="475" y="84" width="397" height="8" rx="4" fill="#1e293b"/>
+    <rect x="475" y="84" width="350" height="8" rx="4" fill="url(#barBlue)"/>
+
+    <!-- Reverse Engineering -->
+    <text x="475" y="122" fill="#e2e8f0">Reverse Engineering</text>
+    <text x="872" y="122" text-anchor="end" fill="#fda4af" font-size="12">Systems &amp; Internals</text>
+    <rect x="475" y="130" width="397" height="8" rx="4" fill="#1e293b"/>
+    <rect x="475" y="130" width="315" height="8" rx="4" fill="url(#barRose)"/>
+
+    <!-- Vibecoding & Exploration -->
+    <text x="475" y="168" fill="#e2e8f0">Vibecoding &amp; Rapid Prototyping</text>
+    <text x="872" y="168" text-anchor="end" fill="#c4b5fd" font-size="12">AI-First Iteration</text>
+    <rect x="475" y="176" width="397" height="8" rx="4" fill="#1e293b"/>
+    <rect x="475" y="176" width="370" height="8" rx="4" fill="url(#barViolet)"/>
+  </g>
+</svg>
